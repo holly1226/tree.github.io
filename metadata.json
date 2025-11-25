@@ -1,0 +1,8 @@
+{
+  "name": "Emotional Forest Canvas",
+  "description": "A generative art experience where your facial emotions and hand gestures cultivate a digital forest ecosystem.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
